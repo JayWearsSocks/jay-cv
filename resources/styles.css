@@ -24,12 +24,16 @@ body {
 
     color: white;
     text-align: center;
-    padding-top: 0.5rem;
-    padding-bottom: 1rem;
+    padding: 1rem;
 }
 
 .banner h1 {
     font-size: 3rem;
+    margin: 0.5rem auto;
+}
+
+.banner h2{ 
+    margin: 0.5rem auto;
 }
 
 #middle {
