@@ -10,6 +10,12 @@ html {
     font-family: helvetica, arial, sans-serif;
 }
 
+body {
+    box-sizing: border-box;
+}
+
+/* banner */
+
 .banner {
     background: linear-gradient(to top, var(--moss), #0000), url("./images/moss.jpg");
     background-size: cover;
@@ -19,45 +25,27 @@ html {
     color: white;
     text-align: center;
     padding-top: 0.5rem;
-}
-
-.banner * {
-    margin: 2rem auto;
+    padding-bottom: 1rem;
 }
 
 .banner h1 {
     font-size: 3rem;
 }
 
-.banner p {
-    padding: 1rem 15%;
-    margin: 0;
-}
-
-@media only screen and (max-width: 810px) {
-    .banner p {
-        text-align: left;
-    }  
-}
 #middle {
     display: flex;
     flex-direction: row;
     /* background-color: lightpink; */
 }
 
+/* aside */
+
 aside {
     width: 30%;
+    max-width: 340px;
     padding: 0 2rem 2rem;
     background-color: var(--moss);
     color: white;
-}
-
-aside section {
-    margin-bottom: 2rem;
-}
-
-aside hr {
-    color: var(--lightLeaf);
 }
 
 aside h2 {
@@ -71,77 +59,36 @@ aside h3 {
     font-style: italic;
     font-weight: lighter;
     margin-top: 1.5rem;
-    margin-bottom: 0;
-    
+    margin-bottom: 0.5rem;
 }
 
-aside h4 {
-    font-weight: bolder;
-    margin: 1.0rem 0 0.3rem;
-}
+/* lists and links */
 
-aside ul {
-    margin: 0 0 0 1rem;
+ul {
+    margin: 0 0 0 0.5rem;
     padding: 0;
 }
-
-aside ul.stack-items {
-    display: grid;
-    grid-template-columns: minmax(auto, 150px) auto;
-}
-
-aside li {
+li {
     list-style-type: none;
-    margin: 0.2rem 0.5rem 0 0.5rem;
-}
-
-aside ul.competencies li {
     padding-left: 0.5em;
 }
 
-aside ul.competencies li::marker {
-    content: "✔";
-}
-
-/* ul li::marker {
-    content: "🌸";
-    content: "🌿";
-    content: "🪴";
-    content: "🌱";
-} */
-
-main {
-    display: inline-block;
-    width: 66%;
-    max-width: 680px;
-    vertical-align: top;
-    box-sizing: border-box;
-
-    padding: 0 2rem 1rem;
-}
-
-@media only screen and (max-width: 720px) {
-    #middle {
-        flex-direction: column;
-    }
-    aside {
-        display: block;
-        width: 100%;
-    }
-    main {
-        display: block;
-        width: 100%;
-    }
+li::marker {
+    content: "►";
 }
 
 a {
     text-decoration: underline;
 }
 
-a.stack {
-    text-decoration: none;
-    font-family: monospace;
-    font-weight: bolder;
+/* main */
+
+main {
+    display: inline-block;
+    width: 66%;
+    max-width: 680px;
+    vertical-align: top;
+    padding: 0 2rem 1rem;
 }
 
 main h2 {
@@ -173,9 +120,7 @@ article li {
     padding-left: 0.5em;
 }
 
-article li::marker{
-    content: "✔";
-}
+/* footer  */
 
 footer {
     background: var(--leaf);
@@ -198,6 +143,25 @@ footer section.contact {
 
 footer section.source {
     color: lightgrey
+}
+
+/* screen-size adjustments */
+
+@media only screen and (max-width: 720px) {
+    #middle {
+        flex-direction: column;
+        max-width: 100%;
+    }
+    aside {
+        display: block;
+        max-width: none;
+        width: auto;
+    }
+    main {
+        display: block;
+        max-width: none;
+        width: auto;
+    }
 }
 
 @media only screen and (max-width: 600px) {
